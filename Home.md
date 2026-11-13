@@ -21,4 +21,4 @@
 - [[Classical Version]]
 - [[Deadlock Prevention Version]]
 
-**[[Refrences]]**
+**[[References]]**
